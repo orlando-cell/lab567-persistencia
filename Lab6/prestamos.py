@@ -1,6 +1,11 @@
+# ============================================================
+# MODULO DE PRÉSTAMOS
+# Autor: Zinedine Michael Callirgos Cabanillas
+# ============================================================
+
 def registrar_prestamo(lista_equipos):
     print("\n--- REGISTRAR PRESTAMO ---")
-    codigo = input("Codigo del equipo a prestar:") ")
+    codigo = input("Codigo del equipo a prestar: ")
 
     for eq in lista_equipos:
         if eq["codigo"] == codigo:
